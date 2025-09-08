@@ -1,0 +1,59 @@
+/* Set background color for the widget */
+QWidget {
+    background-color: #f4f4f4;
+}
+
+/* Style for QPushButton */
+QPushButton {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+QPushButton:hover {
+    background-color: #45a049;
+}
+
+QPushButton:pressed {
+    background-color: #3e8e41;
+}
+
+/* Style for QLineEdit */
+QLineEdit {
+    padding: 5px;
+    font-size: 14px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    background-color: white;
+}
+
+/* Style for QTableWidget */
+QTableWidget {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    font-size: 14px;
+}
+
+QTableWidget::item {
+    padding: 8px;
+}
+
+QTableWidget::item:selected {
+    background-color: #4CAF50;
+    color: white;
+}
+
+/* Header for the QTableWidget */
+QHeaderView::section {
+    background-color: #f1f1f1;
+    font-size: 14px;
+    padding: 5px;
+    border: 1px solid #ddd;
+}
+
+QTableWidget QTableCornerButton::section {
+    background-color: #f1f1f1;
+}

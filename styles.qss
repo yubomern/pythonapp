@@ -1,0 +1,60 @@
+/* General Styling */
+QWidget {
+    background-color: #2E3440;
+    color: #ECEFF4;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+/* QLabel */
+QLabel {
+    font-weight: bold;
+}
+
+/* QLineEdit */
+QLineEdit {
+    background-color: #3B4252;
+    border: 1px solid #4C566A;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+/* QPushButton */
+QPushButton {
+    background-color: #5E81AC;
+    border: none;
+    border-radius: 5px;
+    color: #ECEFF4;
+    padding: 8px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #81A1C1;
+}
+
+QPushButton:pressed {
+    background-color: #4C566A;
+}
+
+/* QTextEdit */
+QTextEdit {
+    background-color: #3B4252;
+    border: 1px solid #4C566A;
+    border-radius: 5px;
+    padding: 5px;
+    color: #ECEFF4;
+}
+
+/* QComboBox */
+QComboBox {
+    background-color: #3B4252;
+    border: 1px solid #4C566A;
+    border-radius: 5px;
+    color: #ECEFF4;
+}
+
+QComboBox QAbstractItemView {
+    background-color: #3B4252;
+    selection-background-color: #5E81AC;
+}
